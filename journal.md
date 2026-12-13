@@ -1,0 +1,8 @@
+this is the journal for devving the stand
+i am just modeling this, this journal is created after the fact soo i dont remember too much but i remember the pain i went through for this,
+
+the 3d model of just the headphone stand was a bit boring, took me like 15m to make it and ie. just boring, so i decided to spice it up a bit
+i originally made it such that i could actually have it moving around with motors butt i could not, like COULD NOT get the cams to move the way i wanted to , i battled that for like... 2 hrs i guess, then finally decided i dont wanna do it anymoar and js ditched it and now just made it a posable. well i dont need it to walk around anyway, if i wanted it to really move around and stull itd be a pain, and i usually dont have moving headphone stands, i dont think anyone really has a use for it. sooo its just a posable unnerving cursed object. 
+so now that its finally done the assembly instruct is kinda bad but i have no way of explaining it without diagrams and i dont know how to make diagrams sooo i guess just bear with me and refer the 3d models? ehhh ig.
+
+note for the reviewer: this was submitted to atlantis but i can assure that at the time of shipping in embassy, i have requested them to remove it from their records and i have not recieved any prizes for this and is currently just stuck in "changes requested" so it wont move in the queue. no ai was used (like who would need ai for modelling, its more fun to diy. ehh none the less), please do enjoy this cursed object and prolly print and assemble it if you have a printer? tu..
