@@ -49,6 +49,8 @@ now take 2 of the leg assemblies you made, 3 of the offsetters and 2 spacers. pl
 
 disclaimer: all the screws are force threaded so you are gonna have a hard time posing it after assembly if you use fully threaded bolts. I recommend fully threaded ones when doing a pose once and forget but use a smooth rod one when you want to pose it later but expect it to dive every 5 seconds. this was designed with the most apathy I could conjure so bear with me. 
 
+![dassembled](screenies/assembled.png)
+
 this is just a copy paste of the printables descreption, please do visit the printables page if you would like that better. 
 https://www.printables.com/model/1881939-octopod-headphonestand
 
